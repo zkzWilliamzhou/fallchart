@@ -1,0 +1,60 @@
+{
+  "propositions": [
+    {
+      "id": "prop-001",
+      "type": "requirement",
+      "content": "用户需要登录",
+      "source": "PRD",
+      "priority": "high",
+      "position": {"row": 1, "col": 0}
+    },
+    {
+      "id": "prop-002",
+      "type": "implementation",
+      "content": "实现OAuth2登录",
+      "source": "设计文档",
+      "priority": "critical",
+      "position": {"row": 15, "col": 5}
+    },
+    {
+      "id": "prop-003",
+      "type": "value",
+      "content": "提高用户留存率15%",
+      "source": "商业目标",
+      "priority": "critical",
+      "position": {"row": 50, "col": 25}
+    },
+    {
+      "id": "prop-004",
+      "type": "implementation",
+      "content": "实现密码登录",
+      "source": "任务列表",
+      "priority": "high",
+      "position": {"row": 8, "col": 3}
+    },
+    {
+      "id": "prop-005",
+      "type": "requirement",
+      "content": "用户需要注册",
+      "source": "PRD",
+      "priority": "medium",
+      "position": {"row": 2, "col": 0}
+    }
+  ],
+  "chains": [
+    {
+      "id": "chain-001",
+      "name": "认证功能",
+      "type": "requirement",
+      "items": ["prop-005", "prop-001", "prop-004", "prop-002"],
+      "strength": 0.85
+    },
+    {
+      "id": "chain-002",
+      "name": "用户留存",
+      "type": "value",
+      "items": ["prop-001", "prop-002", "prop-003"],
+      "strength": 0.92
+    }
+  ]
+}
