@@ -1,5 +1,5 @@
 {
-  "name": "@zkzwilliamzhou/fallchart",
+  "name": "@zkz-william/fallchart",
   "version": "0.1.0",
   "description": "Visualize all fallout chains in one network. Map complete paths from code to value.",
   "main": "dist/index.js",
