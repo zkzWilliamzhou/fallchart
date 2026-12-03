@@ -1,5 +1,7 @@
 # fallchart
 
+> **Install note (2026-12-03):** this project is not yet published to npm/PyPI. Install directly from GitHub until the first registry release.
+
 [![Version](https://img.shields.io/npm/v/fallchart.svg)](https://npmjs.org/package/fallchart)
 [![License](https://img.shields.io/npm/l/fallchart.svg)](LICENSE)
 [![TypeScript](https://img.shields.io/badge/%3C%2F%3E-TypeScript-%230074c1.svg)](https://www.typescriptlang.org/)
@@ -17,7 +19,7 @@ fallchart 将项目中的所有"坠落链"（fallout chains）可视化为交互
 ## 安装
 
 ```bash
-npm install -g fallchart
+npm install -g github:zkzWilliamzhou/fallchart
 # 或
 npx fallchart
 ```
