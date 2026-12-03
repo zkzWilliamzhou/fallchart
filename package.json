@@ -1,5 +1,5 @@
 {
-  "name": "fallchart",
+  "name": "@zkzwilliamzhou/fallchart",
   "version": "0.1.0",
   "description": "Visualize all fallout chains in one network. Map complete paths from code to value.",
   "main": "dist/index.js",
@@ -10,7 +10,14 @@
     "lint": "eslint src/**/*.ts",
     "start": "node dist/index.js"
   },
-  "keywords": ["fallout", "chain", "value", "visualization", "mermaid", "graph"],
+  "keywords": [
+    "fallout",
+    "chain",
+    "value",
+    "visualization",
+    "mermaid",
+    "graph"
+  ],
   "author": "WorkBuddy",
   "license": "MIT",
   "devDependencies": {
